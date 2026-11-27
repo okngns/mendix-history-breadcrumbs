@@ -1,0 +1,47 @@
+{
+  "name": "history-breadcrumbs",
+  "widgetName": "HistoryBreadcrumbs",
+  "version": "1.1.0",
+  "description": "Breadcrumb trail and back button that follow the browser history (back/forward, Close page). No per-page setup: place it once in a layout.",
+  "copyright": "© 2026 INNAX. Licensed under the Apache License 2.0.",
+  "author": "INNAX",
+  "engines": {
+    "node": ">=20"
+  },
+  "license": "Apache-2.0",
+  "config": {
+    "projectPath": "../../",
+    "mendixHost": "http://localhost:8080",
+    "developmentPort": 3000
+  },
+  "packagePath": "innax",
+  "marketplace": {
+    "minimumMXVersion": "11.12.5",
+    "appNumber": null,
+    "appName": "History Breadcrumbs",
+    "reactReady": true
+  },
+  "scripts": {
+    "start": "pluggable-widgets-tools start:server",
+    "dev": "pluggable-widgets-tools start:web",
+    "build": "pluggable-widgets-tools build:web",
+    "lint": "pluggable-widgets-tools lint",
+    "lint:fix": "pluggable-widgets-tools lint:fix",
+    "release": "pluggable-widgets-tools release:web"
+  },
+  "devDependencies": {
+    "@mendix/pluggable-widgets-tools": "^10.21.0"
+  },
+  "dependencies": {},
+  "resolutions": {
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/okngns/mendix-history-breadcrumbs.git"
+  },
+  "bugs": {
+    "url": "https://github.com/okngns/mendix-history-breadcrumbs/issues"
+  }
+}

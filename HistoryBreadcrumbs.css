@@ -1,0 +1,74 @@
+/* History breadcrumbs - neutral styling; theme it with the CSS variables below (e.g. in your app theme). */
+.widget-history-breadcrumbs {
+    --hb-link-color: var(--brand-primary, #264ae5);
+    --hb-current-color: var(--font-color-header, #0a1325);
+    --hb-separator-color: var(--gray, #999999);
+    --hb-font-size: 13px;
+    --hb-back-radius: 4px;
+    --hb-back-hover-color: #ffffff;
+    --hb-separator: "›"; /* › */
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin: 0 0 8px 0;
+    font-size: var(--hb-font-size);
+}
+.widget-history-breadcrumbs__back {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    padding: 2px 10px;
+    border: 1px solid var(--hb-link-color);
+    border-radius: var(--hb-back-radius);
+    background: transparent;
+    color: var(--hb-link-color);
+    font-size: var(--hb-font-size);
+    line-height: 1.5;
+    white-space: nowrap;
+    cursor: pointer;
+}
+.widget-history-breadcrumbs__back--icon {
+    justify-content: center;
+    width: 22px;
+    height: 22px;
+    padding: 0;
+}
+.widget-history-breadcrumbs__back > span {
+    display: inline;
+    margin: 0;
+}
+.widget-history-breadcrumbs__back:hover,
+.widget-history-breadcrumbs__back:focus-visible {
+    background: var(--hb-link-color);
+    color: var(--hb-back-hover-color);
+}
+.widget-history-breadcrumbs__list {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+.widget-history-breadcrumbs__item {
+    display: inline-flex;
+    align-items: center;
+}
+.widget-history-breadcrumbs__item + .widget-history-breadcrumbs__item::before {
+    content: var(--hb-separator);
+    margin: 0 6px;
+    color: var(--hb-separator-color);
+}
+.widget-history-breadcrumbs__link {
+    color: var(--hb-link-color);
+    text-decoration: none;
+}
+.widget-history-breadcrumbs__link:hover,
+.widget-history-breadcrumbs__link:focus-visible {
+    text-decoration: underline;
+}
+.widget-history-breadcrumbs__current {
+    color: var(--hb-current-color);
+    font-weight: 500;
+}
